@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bootstrap overrides (light) — keep minimal to reduce conflicts */
+.btn-rounded { border-radius: 1rem; }
+.container-narrow { max-width: 980px; }
