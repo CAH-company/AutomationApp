@@ -6,15 +6,15 @@ const translations = {
     hero: {
       title: "Automatyzacje procesów biznesowych",
       subtitle: "Przyspiesz działanie firmy dzięki inteligentnym workflow i integracjom.",
-      ctaPrimary: "Umów demo",
+      ctaPrimary: "Umów Spotkanie",
       ctaSecondary: "Zobacz ofertę"
     },
     features: {
       title: "Co robimy",
       items: [
-        { title: "Integracje systemów", desc: "Łączymy CRM, ERP, e‑commerce i narzędzia SaaS." },
-        { title: "Workflow no‑code/low‑code", desc: "Budujemy automatyzacje w oparciu o wiodące platformy." },
-        { title: "AI w praktyce", desc: "Wdrażamy asystentów i analitykę predykcyjną." },
+        { title: "Integracje systemów", desc: "Łączymy CR" },
+        { title: "Workflow", desc: "Budujemy automatyzacje procesów w oparciu o wiodące platformy." },
+        { title: "AI w praktyce", desc: "Tworzymy i wdrażamy agnetów AI który pomogają w działalonści twojej firmy" },
       ]
     },
     cta: {
@@ -45,7 +45,7 @@ const translations = {
     hero: {
       title: "Business process automation",
       subtitle: "Accelerate your company with smart workflows and integrations.",
-      ctaPrimary: "Book a demo",
+      ctaPrimary: "Book a meeting",
       ctaSecondary: "See services"
     },
     features: {

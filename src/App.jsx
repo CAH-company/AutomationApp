@@ -6,9 +6,12 @@ import './styles.css'
 
 function Brand() {
   return (
-    <Link to="/" className="flex items-center gap-2">
-      <img src="/favicon.svg" alt="CracovAutomationHub" className="h-8 w-8" />
-      <span className="font-bold tracking-tight text-xl">CracovAutomationHub</span>
+    <Link to="/" className="flex items-center">
+      <img
+        src="/logo.svg"   // <-- Twój plik SVG w katalogu public/
+        alt="CracovAutomationHub"
+        className="h-10 md:h-12 object-contain"
+      />
     </Link>
   )
 }
@@ -28,7 +31,7 @@ function LanguageSwitch() {
 
 function Navbar() {
   const { t } = useI18n()
-  const linkClass = ({isActive}) => "px-3 py-2 rounded-xl " + (isActive ? "bg-gray-900 text-white" : "text-gray-700 hover:bg-gray-100")
+  const linkClass = ({isActive}) => "px-3 py-2 rounded-xl " + (isActive ? "bg-brand text-white" : "text-gray-700 hover:bg-brand/10")
   return (
     <nav className="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
       <div className="container mx-auto px-4 py-3 flex items-center justify-between">
@@ -57,8 +60,8 @@ function Hero() {
           {t.hero.subtitle}
         </p>
         <div className="mt-8 flex items-center justify-center gap-3">
-          <Link to="/contact" className="btn btn-dark btn-lg btn-rounded shadow">{t.hero.ctaPrimary}</Link>
-          <a href="#services" className="btn btn-outline-dark btn-lg btn-rounded">{t.hero.ctaSecondary}</a>
+        <Link to="/contact" className="btn btn-lg btn-rounded shadow text-white" style={{ backgroundColor: '#4c8bf5' }}>{t.hero.ctaPrimary}</Link>
+        <a href="#services" className="btn btn-lg btn-rounded border-2" style={{ borderColor: '#4c8bf5', color: '#4c8bf5' }}>{t.hero.ctaSecondary}</a>
         </div>
       </div>
     </header>
@@ -92,7 +95,7 @@ function CTA() {
           <h3 className="text-2xl font-extrabold">{t.cta.title}</h3>
           <p className="text-gray-300 mt-1">{t.cta.subtitle}</p>
         </div>
-        <Link to="/contact" className="btn btn-light btn-lg btn-rounded">{t.cta.button}</Link>
+        <Link to="/contact" className="btn btn-lg btn-rounded shadow text-white" style={{ backgroundColor: '#4c8bf5' }}>{t.cta.button}</Link>
       </div>
     </section>
   )
